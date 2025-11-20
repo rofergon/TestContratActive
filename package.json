@@ -1,0 +1,36 @@
+{
+  "name": "testcontratactive",
+  "version": "1.0.0",
+  "description": "Hardhat project for Base Sepolia blockchain development",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:local": "hardhat ignition deploy ./ignition/modules/SimpleStorage.js --network localhost",
+    "deploy:sepolia": "hardhat ignition deploy ./ignition/modules/SimpleStorage.js --network baseSepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "console:local": "hardhat console --network localhost",
+    "console:sepolia": "hardhat console --network baseSepolia"
+  },
+  "keywords": [
+    "hardhat",
+    "solidity",
+    "base",
+    "base-sepolia",
+    "blockchain",
+    "smart-contracts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.2",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.27.0"
+  }
+}
